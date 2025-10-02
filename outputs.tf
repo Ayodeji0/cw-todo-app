@@ -7,7 +7,7 @@ output "node_public_ip" {
 
 }
 
-output "postgre_private_ip" {
+output "postgres_private_ip" {
   value = aws_instance.managed_nodes[0].private_ip
 
 }
